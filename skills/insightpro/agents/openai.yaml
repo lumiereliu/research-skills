@@ -1,0 +1,6 @@
+interface:
+  display_name: "InsightPro"
+  short_description: "检索科研论文、核心发现和开放问题，支持公共知识库与本地论文库"
+  default_prompt: "使用 $insightpro 直接检索 Agentic RL 的研究发现与来源论文。"
+policy:
+  allow_implicit_invocation: false
